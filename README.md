@@ -1,8 +1,8 @@
 # Hi, I'm Nur Alam 
-### Application Security Engineer | Security Researcher & Developer
+### Spring Boot Backend Developer | API & Application Security
 
 
-I bridge the gap between software development and security. With a strong background in software engineering (**Spring Boot, JavaScript, Python**) and active experience in offensive security & bug hunting, I specialize in building secure-by-design architectures, conducting deep vulnerability research, and automating security controls within modern CI/CD pipelines.
+I bridge the gap between software development and security. With a strong background in software engineering (**Spring Boot, JavaScript**) and active experience in offensive security & bug hunting, I specialize in building secure-by-design architectures, conducting deep vulnerability research, and automating security controls within modern CI/CD pipelines.
 
 
 ---
@@ -27,14 +27,11 @@ Here is a curated collection of my work demonstrating secure coding, security au
 ### 1. [springboot-appsec-blueprint](https://github.com/alamnur7/springboot-appsec-blueprint)
 **Focus:** Secure-by-Design Architecture & Remediation Patterns
 Reference implementations for secure **REST API** patterns built with **Java Spring Boot** and containerized infrastructure (Docker), featuring documented security architecture and authentication/authorization flows inside /docs (IAM integration, Rate Limiting, Input Sanitization), alongside concrete code-level fixes and defensive coding patterns mapped to common **OWASP** vulnerabilities.
-### 2. [secure-api-architecture-blueprint](https://github.com/alamnur7/secure-api-architecture-blueprint)
-**Focus**: Security Standards, Threat Modeling & Defense-in-Depth Theory
-Full-stack architectural blueprints **(Spring Boot, Flutter, PostgreSQL)** grounded in OWASP Top 10 and OWASP API Security Top 10 standards, featuring theoretical security flows modeled with Mermaid.js across Stateless Auth (JWT), Role-Based Access Control (RBAC), and DevSecOps CI/CD pipelines, alongside layered defense concepts spanning application-level validation, network resilience (Rate Limiting, CORS), and infrastructure hardening (VPS, UFW, SSH).
-### 3. [appsec-scripting-toolkit](https://github.com/alamnur7/appsec-scripting-toolkit)
+### 2. [alams3c](https://github.com/alamnur7/alams3c)
 **Focus:** Security Automation & Reconnaissance Pipeline
 Modular automation scripts built with **Bash** and **Java** for passive asset discovery, HTTP verification, and endpoint harvesting.
 Structured workspace architecture designed for resource efficiency and seamless downstream integration into testing tools (ffuf, nuclei, Burp Suite).
-### 4. [web-security-research-notes](https://github.com/alamnur7/web-security-research-notes)
+### 3. [security-research-notes](https://github.com/alamnur7/security-research-notes)
 **Focus:** Vulnerability Analysis, Root-Cause Dissection & Remediation
 Comprehensive security research write-ups analyzing real-world vulnerability classes (BOLA/IDOR, Stored DOM-XSS, etc.).
 Detailed attack chain sequence diagrams (**Mermaid.js**), HTTP PoC requests, root-cause analyses, and concrete server/client-side remediation code.
